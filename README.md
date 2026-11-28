@@ -1,82 +1,170 @@
-# AVERO — Premium Ladies Beauty Parlour
+# ✨ AVERO – Premium Ladies Beauty Parlour
 
-A responsive, luxury, animated React + Vite frontend website built for **AVERO – Premium Ladies Beauty Parlour** (*"BEAUTY BEYOND ORDINARY."*).
+**Beauty Beyond Ordinary.**
 
-## Project Structure
+AVERO is a premium, modern and elegant Ladies Beauty Parlour Website designed to showcase professional beauty services, bridal makeup, skincare, haircare and luxury beauty experiences.
 
-```text
-AVERO/
-├── public/
-│   ├── images/
-│   ├── videos/
-│   └── favicon.svg
-├── src/
-│   ├── assets/
-│   │   └── images/
-│   ├── components/
-│   │   ├── CinematicBackgroundVideo.jsx
-│   │   ├── CustomCursor.jsx
-│   │   ├── Footer.jsx
-│   │   ├── MagneticButton.jsx
-│   │   ├── Navbar.jsx
-│   │   ├── PageHeader.jsx
-│   │   ├── Preloader.jsx
-│   │   ├── SafeImage.jsx
-│   │   ├── ScrollProgress.jsx
-│   │   └── WhatsAppFloat.jsx
-│   ├── pages/
-│   │   ├── HomePage.jsx
-│   │   ├── AboutPage.jsx
-│   │   ├── ServicesPage.jsx
-│   │   ├── BridalStudioPage.jsx
-│   │   ├── ExpertsPage.jsx
-│   │   ├── GalleryPage.jsx
-│   │   ├── PackagesPage.jsx
-│   │   └── ContactPage.jsx
-│   ├── sections/
-│   │   ├── HeroSection.jsx
-│   │   ├── WelcomeSection.jsx
-│   │   ├── ServicesSection.jsx
-│   │   ├── TransformationVideoSection.jsx
-│   │   ├── BridalStudioSection.jsx
-│   │   ├── WhyChooseSection.jsx
-│   │   ├── ExpertsSection.jsx
-│   │   ├── GallerySection.jsx
-│   │   ├── PackagesSection.jsx
-│   │   ├── TestimonialsSection.jsx
-│   │   ├── InstagramSection.jsx
-│   │   └── ClosingShowcaseSection.jsx
-│   ├── data/
-│   │   └── beautyData.js
-│   ├── hooks/
-│   │   ├── useGsapReveal.js
-│   │   ├── useInView.js
-│   │   └── useScrollPosition.js
-│   ├── styles/
-│   │   └── animations.css
-│   ├── App.jsx
-│   ├── main.jsx
-│   └── index.css
-├── index.html
-├── package.json
-└── vite.config.ts
+The website features a sophisticated design, cinematic background videos, smooth animations and a fully responsive layout to deliver an exceptional user experience across desktop, tablet and mobile devices.
+
+## 🌐 Live Website
+
+**Visit AVERO:** https://palour.vercel.app/
+
+## 📸 About the Project
+
+AVERO is a frontend showcase project built with a luxury beauty salon aesthetic. It represents a modern ladies beauty parlour with elegant layouts, premium visuals and interactive elements.
+
+The goal is to create a visually stunning online presence for beauty salons and parlours.
+
+## ✨ Key Features
+
+- **Premium UI/UX:** Elegant and modern luxury beauty parlour design.
+- **Fully Responsive:** Optimized for desktop, laptop, tablet and mobile devices.
+- **Cinematic Background Videos:** Beautiful autoplaying, muted and looping beauty videos.
+- **Smooth Animations:** Advanced transitions and interactive visual effects.
+- **Interactive Navigation:** Responsive navbar with mobile hamburger menu.
+- **Beauty Services:** Dedicated sections showcasing professional beauty treatments.
+- **Bridal Studio:** Special bridal makeup and pre-bridal showcase.
+- **Our Experts:** Professional beauty expert profiles.
+- **Image Gallery:** Beautiful beauty photography and interactive gallery.
+- **Premium Packages:** Showcase of different beauty packages.
+- **Testimonials:** Customer review showcase.
+- **Instagram Showcase:** Social-media-inspired beauty gallery.
+- **Contact Section:** Easy ways to connect with the brand.
+
+## 💄 Beauty Services
+
+AVERO showcases a variety of ladies beauty parlour services:
+
+- Bridal Makeup
+- Party Makeup
+- Engagement Makeup
+- Facial & Skincare
+- Haircut & Hair Styling
+- Hair Spa & Treatment
+- Manicure & Pedicure
+- Nail Art
+- Pre-Bridal Treatments
+- Waxing & Threading
+- Saree Draping
+- Eyebrow & Eyelash Services
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| Vite | Development and build tool |
+| Tailwind CSS | Styling and responsive design |
+| Framer Motion | UI animations |
+| GSAP | Advanced animations |
+| Lenis | Smooth scrolling |
+| React Router | Page navigation |
+| Lucide React | Icons |
+| JavaScript | Functionality |
+
+## 🎨 Design & Theme
+
+AVERO follows a premium feminine design language.
+
+**Color Palette:**
+- Cream
+- Champagne
+- Blush Pink
+- Rose
+- Muted Gold
+- Dark Brown
+
+The design combines elegant typography, premium photography, cinematic visuals and smooth interactions.
+
+## 📱 Responsive Design
+
+The website is designed to work across:
+
+- Desktop Computers
+- Laptops
+- Tablets
+- Android Smartphones
+- iPhones
+
+## 🚀 Getting Started
+
+Follow these steps to run the project locally.
+
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
 ```
 
-## Local Setup & Production Build
+### 2. Navigate to Project Folder
+
+```bash
+cd AVERO
+```
+
+### 3. Install Dependencies
 
 ```bash
 npm install
+```
+
+### 4. Start Development Server
+
+```bash
 npm run dev
+```
+
+### 5. Open in Browser
+
+```text
+http://localhost:5173
+```
+
+## 📦 Production Build
+
+To create an optimized production build:
+
+```bash
 npm run build
 ```
 
-## Responsive Silent Background Videos
+To preview the production build:
 
-Drop muted MP4 salon footage into `public/videos/`:
-- `hero-beauty.mp4` (and optional `hero-beauty-mobile.mp4` for vertical mobile viewports)
-- `transformation-beauty.mp4` (and optional `transformation-beauty-mobile.mp4`)
+```bash
+npm run preview
+```
 
-## Developer Contact
+## 🌍 Deployment
 
-- **Designed & Developed by:** Aman Kumar
-- **Email:** [amankumarroy548@gmail.com](mailto:amankumarroy548@gmail.com)
+The website is deployed using Vercel.
+
+**Live Demo:** https://palour.vercel.app/
+
+## 👨‍💻 Developer
+
+**Aman Kumar**
+
+Frontend Developer | React.js Developer
+
+I enjoy building modern, responsive and interactive web experiences with a focus on clean design, smooth animations and user experience.
+
+📧 **Email:** amankumardeveloper108@gmail.com
+
+📧 **Contact:** amankumarroy548@gmail.com
+
+🐙 **GitHub:** https://github.com/AMAN-tech-collab
+
+## ⭐ Support
+
+If you like this project, consider giving it a ⭐ on GitHub.
+
+---
+
+<p align="center">
+  **AVERO – BEAUTY BEYOND ORDINARY.** ✨
+</p>
+
+<p align="center">
+  Designed & Developed with ❤️ by Aman Kumar
+</p>
