@@ -1,0 +1,6 @@
+{
+  "name": "AVERO",
+  "description": "AVERO — Premium Ladies Beauty Parlour offering bridal makeup, skincare, hair styling, nail art, and curated luxury beauty packages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

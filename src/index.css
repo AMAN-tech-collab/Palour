@@ -1,0 +1,60 @@
+@import "tailwindcss";
+@import "./styles/animations.css";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --color-cream: #f8f3ee;
+  --color-blush: #ebcfcc;
+  --color-champagne: #e8d8c8;
+  --color-rose: #b77c80;
+  --color-gold: #c5a46d;
+  --color-espresso: #302522;
+}
+
+@layer base {
+  html {
+    background-color: #f8f3ee;
+    color: #302522;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: #f8f3ee;
+    color: #302522;
+    min-width: 320px;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-serif {
+    font-family: var(--font-serif);
+  }
+
+  img,
+  video,
+  svg {
+    max-width: 100%;
+  }
+
+  :focus-visible {
+    outline: 2px solid #c5a46d;
+    outline-offset: 2px;
+  }
+}
+
+/* Clean horizontal swipe containers for compact mobile filter bars */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
